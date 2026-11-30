@@ -2,6 +2,10 @@
 
 A responsive personal portfolio made with plain HTML and CSS.
 
+## Live site
+
+Visit <https://imranismail6889.github.io/CODSOFT_TASKSNO/>.
+
 ## View locally
 
 Open `index.html` in a browser. No build tools or package installation are required.

@@ -8,4 +8,4 @@ Open the [`portfolio/`](portfolio/) folder for the website source, assets, and p
 
 ## Deployment
 
-GitHub Pages publishes the repository root from `main`. The root `index.html` forwards visitors to the portfolio in `portfolio/`.
+GitHub Pages deploys the contents of `portfolio/` from `main` using the workflow in `.github/workflows/pages.yml`.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">ScamShield AI interface concept</title><desc id="desc">A clean dashboard flags a suspicious text message and lists warning signs.</desc>
+  <rect width="1000" height="620" fill="#dbe4d9"/>
+  <circle cx="870" cy="75" r="180" fill="#c5ef59" opacity=".72"/>
+  <rect x="130" y="70" width="740" height="480" rx="17" fill="#fffefa" stroke="#18241d" stroke-opacity=".13"/>
+  <rect x="130" y="70" width="740" height="50" rx="17" fill="#18241d"/><path d="M130 103h740v17H130z" fill="#18241d"/>
+  <circle cx="158" cy="95" r="5" fill="#c5ef59"/><circle cx="177" cy="95" r="5" fill="#fffefa" opacity=".5"/><circle cx="196" cy="95" r="5" fill="#fffefa" opacity=".3"/>
+  <text x="225" y="100" fill="#fffefa" font-family="Arial,sans-serif" font-size="13" font-weight="700">SCAMSHIELD / MESSAGE CHECK</text>
+  <text x="174" y="166" fill="#788478" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ANALYSIS COMPLETE</text>
+  <rect x="174" y="190" width="652" height="95" rx="8" fill="#f4f5ee"/>
+  <circle cx="208" cy="225" r="17" fill="#e7d9c8"/><text x="201" y="231" fill="#344438" font-family="Arial,sans-serif" font-size="14" font-weight="700">?</text>
+  <text x="240" y="224" fill="#18241d" font-family="Arial,sans-serif" font-size="14" font-weight="700">Unknown sender</text>
+  <text x="240" y="251" fill="#626e64" font-family="Arial,sans-serif" font-size="13">Your parcel is on hold. Pay a small fee now to release it:</text>
+  <text x="240" y="271" fill="#536dd8" font-family="Arial,sans-serif" font-size="13">short-link.example/track</text>
+  <rect x="174" y="309" width="652" height="190" rx="8" fill="#fffefa" stroke="#e5e8df"/>
+  <circle cx="211" cy="354" r="19" fill="#f7e6ce"/><path d="M211 342l12 22h-24z" fill="#c17829"/><rect x="209.5" y="348" width="3" height="8" rx="1" fill="#fff"/><circle cx="211" cy="359" r="1.5" fill="#fff"/>
+  <text x="246" y="349" fill="#18241d" font-family="Arial,sans-serif" font-size="19" font-weight="700">Potential scam</text>
+  <text x="246" y="372" fill="#788478" font-family="Arial,sans-serif" font-size="12">Review these signs before taking action</text>
+  <rect x="685" y="332" width="106" height="29" rx="14.5" fill="#f7e6ce"/><text x="705" y="351" fill="#945a21" font-family="Arial,sans-serif" font-size="10" font-weight="700">HIGH RISK</text>
+  <path d="M198 397h604" stroke="#e6e8e0"/>
+  <circle cx="204" cy="425" r="4" fill="#c17829"/><text x="220" y="429" fill="#425047" font-family="Arial,sans-serif" font-size="12">Unexpected urgency and payment request</text>
+  <circle cx="204" cy="460" r="4" fill="#c17829"/><text x="220" y="464" fill="#425047" font-family="Arial,sans-serif" font-size="12">Shortened link from an unverified sender</text>
+  <text x="177" y="529" fill="#788478" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">TEXT PROCESSING + MACHINE LEARNING</text>
+</svg>

@@ -1,4 +1,4 @@
-name: Deploy portfolio to GitHub Pages
+name: Deploy portfolio and landing page to GitHub Pages
 
 on:
   push:
@@ -26,10 +26,17 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Package portfolio site
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          cp -R portfolio/. _site/
+          mkdir -p "_site/Landing page"
+          cp -R "Landing page/." "_site/Landing page/"
+      - name: Package static sites
         uses: actions/upload-pages-artifact@v3
         with:
-          path: portfolio
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+

@@ -1,4 +1,4 @@
-name: Deploy portfolio and landing page to GitHub Pages
+name: Deploy portfolio and task pages to GitHub Pages
 
 on:
   push:
@@ -32,6 +32,8 @@ jobs:
           cp -R portfolio/. _site/
           mkdir -p "_site/Landing page"
           cp -R "Landing page/." "_site/Landing page/"
+          mkdir -p _site/calculator
+          cp -R calculator/. _site/calculator/
       - name: Package static sites
         uses: actions/upload-pages-artifact@v3
         with:

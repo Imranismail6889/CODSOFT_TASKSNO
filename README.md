@@ -12,6 +12,12 @@ Open the [`Landing page/`](<Landing page/>) folder for a responsive Stillday tea
 
 Live landing page: <https://imranismail6889.github.io/CODSOFT_TASKSNO/Landing%20page/>
 
+## Task 3 — Calculator
+
+Open the [`calculator/`](calculator/) folder for the responsive HTML, CSS, and JavaScript calculator. To use it locally, open [`calculator/index.html`](calculator/index.html) in a browser.
+
+Live calculator: <https://imranismail6889.github.io/CODSOFT_TASKSNO/calculator/>
+
 ## Deployment
 
 GitHub Pages deploys the portfolio at the repository root and the landing page at `/Landing%20page/` from `main` using the workflow in `.github/workflows/pages.yml`.

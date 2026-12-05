@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="description" content="A simple, responsive calculator for everyday arithmetic." />
+    <title>Everyday — Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="calculator.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <a class="wordmark" href="./" aria-label="Everyday calculator home">everyday<span aria-hidden="true">.</span></a>
+        <p>Small things, made simple.</p>
+      </header>
+
+      <section class="calculator" aria-label="Calculator">
+        <div class="calculator-topline">
+          <span>CALCULATOR</span>
+          <span class="status"><span class="status-dot" aria-hidden="true"></span> READY</span>
+        </div>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="expression" id="expression" aria-label="Current expression">&nbsp;</div>
+          <output class="result" id="result" aria-label="Display" role="status">0</output>
+        </div>
+
+        <div class="keypad" aria-label="Calculator keys">
+          <button class="key key-function" type="button" data-action="clear" aria-label="Clear all">AC</button>
+          <button class="key key-function" type="button" data-action="sign" aria-label="Change sign">+/−</button>
+          <button class="key key-function" type="button" data-action="percent" aria-label="Percent">%</button>
+          <button class="key key-operator" type="button" data-operator="÷" aria-label="Divide">÷</button>
+
+          <button class="key" type="button" data-digit="7">7</button>
+          <button class="key" type="button" data-digit="8">8</button>
+          <button class="key" type="button" data-digit="9">9</button>
+          <button class="key key-operator" type="button" data-operator="×" aria-label="Multiply">×</button>
+
+          <button class="key" type="button" data-digit="4">4</button>
+          <button class="key" type="button" data-digit="5">5</button>
+          <button class="key" type="button" data-digit="6">6</button>
+          <button class="key key-operator" type="button" data-operator="−" aria-label="Subtract">−</button>
+
+          <button class="key" type="button" data-digit="1">1</button>
+          <button class="key" type="button" data-digit="2">2</button>
+          <button class="key" type="button" data-digit="3">3</button>
+          <button class="key key-operator" type="button" data-operator="+" aria-label="Add">+</button>
+
+          <button class="key key-function key-delete" type="button" data-action="delete" aria-label="Delete last digit">⌫</button>
+          <button class="key" type="button" data-digit="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+          <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+        </div>
+        <p class="hint">Use your keyboard, or tap a key <span aria-hidden="true">↗</span></p>
+      </section>
+      <footer>Made for the everyday math.</footer>
+    </main>
+  </body>
+</html>
+

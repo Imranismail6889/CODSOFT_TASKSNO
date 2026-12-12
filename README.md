@@ -16,6 +16,12 @@ Live landing page: <https://imranismail6889.github.io/CODSOFT_TASKSNO/Landing%20
 
 Open the [`calculator/`](calculator/) folder for the responsive HTML, CSS, and JavaScript calculator. To use it locally, open [`calculator/index.html`](calculator/index.html) in a browser.
 
+## Task 4 — Job Board
+
+Open [`job board/`](<job board/>) for the responsive React job board demo. Run it with `cd "job board"`, `npm install`, and `npm run dev`. The project also includes a Node.js API backed by SQLite; see the [job board README](<job board/README.md>) for details and demo limitations.
+
+Live job board: <https://imranismail6889.github.io/CODSOFT_TASKSNO/job%20board/>
+
 Live calculator: <https://imranismail6889.github.io/CODSOFT_TASKSNO/calculator/>
 
 ## Deployment

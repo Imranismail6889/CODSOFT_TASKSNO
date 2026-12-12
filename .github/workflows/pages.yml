@@ -44,6 +44,8 @@ jobs:
           cp -R calculator/. _site/calculator/
           mkdir -p "_site/job board"
           cp -R "job board/dist/." "_site/job board/"
+          mkdir -p "_site/quiz maker"
+          cp -R "quiz maker/." "_site/quiz maker/"
       - name: Package static sites
         uses: actions/upload-pages-artifact@v3
         with:
@@ -51,4 +53,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-

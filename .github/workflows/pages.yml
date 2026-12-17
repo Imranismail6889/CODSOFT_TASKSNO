@@ -1,4 +1,4 @@
-name: Deploy portfolio and task pages to GitHub Pages
+name: Deploy portfolio, tasks, and e-commerce to GitHub Pages
 
 on:
   push:
@@ -34,6 +34,10 @@ jobs:
         run: |
           npm install --prefix "job board"
           npm run build --prefix "job board"
+      - name: Build e-commerce storefront
+        run: |
+          npm install --prefix "e-commerce"
+          npm run build --prefix "e-commerce"
       - name: Prepare Pages artifact
         run: |
           mkdir -p _site
@@ -42,6 +46,8 @@ jobs:
           cp -R "Landing page/." "_site/Landing page/"
           mkdir -p _site/calculator
           cp -R calculator/. _site/calculator/
+          mkdir -p _site/e-commerce
+          cp -R "e-commerce/dist/." _site/e-commerce/
           mkdir -p "_site/job board"
           cp -R "job board/dist/." "_site/job board/"
           mkdir -p "_site/quiz maker"

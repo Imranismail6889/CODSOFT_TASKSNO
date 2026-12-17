@@ -32,3 +32,9 @@ Live job board: <https://imranismail6889.github.io/CODSOFT_TASKSNO/job%20board/>
 Open [`quiz maker/`](<quiz maker/>) for Sprout, a responsive dark-themed quiz platform with a searchable quiz library, a question builder, shareable quiz links, timed or relaxed quiz rounds, answer-by-answer feedback, saved quizzes, score history, and on-device accounts. Follow its [README](<quiz maker/README.md>) to run it locally. Quiz and profile data are stored in your browser; sharing a link lets other people take your quiz on their own devices.
 
 Live quiz maker: <https://imranismail6889.github.io/CODSOFT_TASKSNO/quiz%20maker/>
+
+## Task 6 — E-commerce Store
+
+Open [`e-commerce/`](e-commerce/) for the responsive Atelier storefront. It includes product search and filters, sorting, product details, saved items, a persistent cart, a demo account, and demo checkout. Run it locally with `cd e-commerce`, `npm install`, and `npm run dev`; see the [e-commerce README](e-commerce/README.md) for setup and demo limitations.
+
+Live e-commerce store: <https://imranismail6889.github.io/CODSOFT_TASKSNO/e-commerce/>

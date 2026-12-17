@@ -1,5 +1,7 @@
 # Atelier — Objects for everyday
 
+**Live website:** [Atelier — Objects for everyday](https://imranismail6889.github.io/CODSOFT_TASKSNO/e-commerce/)
+
 A responsive, animated homewares storefront built with React and Vite. The interface includes product search and category filters, sorting, product detail views, saved pieces, persistent shopping cart, quantity controls, a shipping progress bar, a demo account form, and a demo checkout with a confirmation state. Shopping preferences are stored in the browser's local storage.
 
 ## Run locally

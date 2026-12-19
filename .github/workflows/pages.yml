@@ -38,6 +38,10 @@ jobs:
         run: |
           npm install --prefix "e-commerce"
           npm run build --prefix "e-commerce"
+      - name: Build project management tool
+        run: |
+          npm install --prefix "project managment"
+          npm run build --prefix "project managment"
       - name: Prepare Pages artifact
         run: |
           mkdir -p _site
@@ -50,6 +54,8 @@ jobs:
           cp -R "e-commerce/dist/." _site/e-commerce/
           mkdir -p "_site/job board"
           cp -R "job board/dist/." "_site/job board/"
+          mkdir -p "_site/project managment"
+          cp -R "project managment/dist/." "_site/project managment/"
           mkdir -p "_site/quiz maker"
           cp -R "quiz maker/." "_site/quiz maker/"
       - name: Package static sites

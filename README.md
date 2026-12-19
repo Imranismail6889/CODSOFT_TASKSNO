@@ -38,3 +38,9 @@ Live quiz maker: <https://imranismail6889.github.io/CODSOFT_TASKSNO/quiz%20maker
 Open [`e-commerce/`](e-commerce/) for the responsive Atelier storefront. It includes product search and filters, sorting, product details, saved items, a persistent cart, a demo account, and demo checkout. Run it locally with `cd e-commerce`, `npm install`, and `npm run dev`; see the [e-commerce README](e-commerce/README.md) for setup and demo limitations.
 
 Live e-commerce store: <https://imranismail6889.github.io/CODSOFT_TASKSNO/e-commerce/>
+
+## Task 7 — Project Management Tool
+
+[Orbit](<project managment/>) is a React workspace for creating projects, assigning tasks, setting deadlines, and tracking progress. It includes an animated assistant and a Node.js API backed by SQLite. See the [project README](<project managment/README.md>) for local setup and hosting details.
+
+[Live project management tool](https://imranismail6889.github.io/CODSOFT_TASKSNO/project%20managment/)
